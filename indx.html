@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GEC Siwan Event </title>
+  <meta name="description" content="All annual fests of GEC Siwan in one place: Holi, Sarasvati Puja, Freshers & more. Register, explore schedule, and stay updated." />
+  <link rel="icon" href="logo.jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theme-toggle" aria-label="Toggle theme">🌓</div>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">GEC Siwan Event Hub</div>
+      <nav class="nav-links">
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+        <a href="#register" class="btn-primary">Register</a>
+        <a href="admin.html" class="btn-secondary">Admin</a>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div id="upcomingBanner" class="upcoming-banner"></div>
+
+  <section id="hero" class="hero">
+    
+  <div class="container">
+    <div class="hero-content">
+      <h1>GEC Siwan Annual Fests</h1>
+      <p>Raat ka jashn — culture, celebration, connection. Holi, Sarasvati Puja, Freshers & more.</p>
+      <div class="hero-actions">
+        <a href="#events" class="btn">Explore Events</a>
+        <a href="#register" class="btn-outline">Register Now</a>
+      </div>
+      <div class="countdown-box">
+        <div class="countdown-label">Next:</div>
+        <div id="countdown">Loading...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section id="events" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>All Events</h2>
+        <div class="filters">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+          </select>
+          <input id="searchInput" type="text" placeholder="Search events..." aria-label="Search events">
+        </div>
+      </div>
+      <div id="eventsGrid" class="cards-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2>About</h2>
+      <p>Ye portal GEC Siwan ke saare annual fests ko ek professional, clean interface mein dikhata hai. Events ko search karo, upcoming dekho, aur registration link se jud jao. Sab kuch offline ya lightweight hosting par chal sakta hai.</p>
+    </div>
+  </section>
+
+  <section id="register" class="section">
+    <div class="container">
+      <h2>Register for an Event</h2>
+      <p>Yahan se kisi bhi event ke liye registration karo. Neeche placeholder Google Form embed hai — apna form bana ke URL replace kar do.</p>
+      <div class="embed-wrapper">
+        <iframe src="https://docs.google.com/forms/d/e/your-form-id/viewform?embedded=true" loading="lazy" title="Registration Form" frameborder="0" marginheight="0" marginwidth="0"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>GEC Siwan</h4>
+          <p>Engineering College, Siwan, Bihar</p>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <p>Email: <a href="mailto:events@gecsiwan.edu.in">events@gecsiwan.edu.in</a></p>
+        </div>
+        <div>
+          <h4>Credits</h4>
+          <p>Built by student team. Demonstration prototype.</p>
+        </div>
+      </div>
+      <p class="small">&copy; 2025 GEC Siwan Event Hub. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Event detail modal -->
+  <div id="eventModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-btn" aria-label="Close">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
